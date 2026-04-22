@@ -1,0 +1,541 @@
+ID	Date	Location	Latitude 	Longitude	Beetle species	DNA & PCR Vial ID	DNA gel band 	COI gel
+GB04202023	4/20/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	1	Yes	No
+GB04062023	4/6/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	2	Yes	Yes
+GB04132023	4/13/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	3	Yes	Yes
+GB04202023	4/20/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	4	Yes	Yes
+GB04272023	4/27/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	5	Yes	No
+GB04272023	4/27/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	6	Yes	Yes
+GB04272023	4/27/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	7	Yes	No
+GB04202023	4/20/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	8	Yes	Yes
+GB04202023	4/20/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	9	Yes	Yes
+GB04202023	4/20/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	10	Yes	Yes
+GB05112023	5/11/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	11	Yes	No
+GB05112023	5/11/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	12	Yes	No
+GB05182023	5/18/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	13	Yes	No
+GB05112023	5/11/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	14	No	No
+GB05112023	5/11/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	15	No	No
+GB05112023	5/11/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	16	No	Yes
+GB05112023	5/11/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	17	Yes	No
+GB05042023	5/4/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	18	Yes	Yes
+GB05042023	5/4/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	19	Yes	Yes
+GB05182023	5/18/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	20	No	No
+GB06162023	6/16/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	21	Yes	No
+GB06162023	6/16/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	22	Yes	No
+GB06162023	6/16/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	23	Yes	Yes
+GB06162023	6/16/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	24	Yes	No
+GB06162023	6/16/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	25	No	No
+GB06162023	6/16/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	26	Yes	No
+GB06162023	6/16/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	27	Yes	No
+GB06162023	6/16/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	28	Yes	No
+GB06162023	6/16/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	29	Yes	No
+GB06162023	6/16/2023	Greensboro	38.94958	-75.7407	Chlaenius tricolor	30	Yes	Yes
+HI05042023	5/4/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	31	Yes	Yes
+HI05042023	5/4/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	32	No	Yes
+HI05042023	5/4/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	33	Yes	Yes
+HI05042023	5/4/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	34	Yes	Yes
+HI05252023	5/25/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	35	No	Yes
+HI05302023	5/30/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	36	No	Yes
+HI05302023	5/30/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	37	No	No
+HI05302023	5/30/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	38	No	No
+HI05252023	5/25/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	39	No	No
+HI05252023	5/25/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	40	Yes	No
+HI04282023	4/28/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	41	Yes	No
+HI04282023	4/28/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	42	No	No
+HI04282023	4/28/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	43	Yes	No
+HI04282023	4/28/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	44	Yes	Yes
+HI04192023	4/19/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	45	No	Yes
+HI04282023	4/28/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	46	Yes	Yes
+HI04282023	4/28/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	47	Yes	No
+HI04192023	4/19/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	48	Yes	No
+HI04192023	4/19/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	49	No	Yes
+HI04192023	4/19/2023	Hill	38.69338	-75.165624	Chlaenius tricolor	50	Yes	No
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Chlaenius tricolor	51	Yes	Yes
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Chlaenius tricolor	52	Yes	No
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Chlaenius tricolor	53	Yes	No
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Chlaenius tricolor	54	Yes	No
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Chlaenius tricolor	55	Yes	No
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Chlaenius tricolor	56	Yes	Yes
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Chlaenius tricolor	57	Yes	Yes
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Chlaenius tricolor	58	Yes	Yes
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Chlaenius tricolor	59	Yes	Yes
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Chlaenius tricolor	60	Yes	Yes
+KE04132023	4/13/2023	Kenton	39.24448	-75.66135	Chlaenius tricolor	61	Yes	Yes
+KE04072023	4/7/2023	Kenton	39.24448	-75.66135	Chlaenius tricolor	62	Yes	Yes
+KE04072023	4/7/2023	Kenton	39.24448	-75.66135	Chlaenius tricolor	63	Yes	Yes
+KE04072023	4/7/2023	Kenton	39.24448	-75.66135	Chlaenius tricolor	64	Yes	Yes
+KE04132023	4/13/2023	Kenton	39.24448	-75.66135	Chlaenius tricolor	65	Yes	No
+KE04072023	4/7/2023	Kenton	39.24448	-75.66135	Chlaenius tricolor	66	Yes	No
+KE04072023	4/7/2023	Kenton	39.24448	-75.66135	Chlaenius tricolor	67	Yes	Yes
+KE04072023	4/7/2023	Kenton	39.24448	-75.66135	Chlaenius tricolor	68	Yes	Yes
+KE04132023	4/13/2023	Kenton	39.24448	-75.66135	Chlaenius tricolor	69	Yes	Yes
+KE04132023	4/13/2023	Kenton	39.24448	-75.66135	Chlaenius tricolor	70	Yes	Yes
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Chlaenius tricolor	71	Yes	Yes
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Chlaenius tricolor	72	Yes	Yes
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Chlaenius tricolor	73	Yes	Yes
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Chlaenius tricolor	74	Yes	Yes
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Chlaenius tricolor	75	Yes	Yes
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Chlaenius tricolor	76	Yes	No
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Chlaenius tricolor	77	Yes	Yes
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Chlaenius tricolor	78	Yes	Yes
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Chlaenius tricolor	79	Yes	Yes
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Chlaenius tricolor	80	Yes	No
+CA05182023	5/18/2023	Cattail	38.87429	-75.68269	Chlaenius tricolor	81	No	Yes
+CA05242023	5/24/2023	Cattail	38.87429	-75.68269	Chlaenius tricolor	82	No	Yes
+CA05182023	5/18/2023	Cattail	38.87429	-75.68269	Chlaenius tricolor	83	Yes	Yes
+CA05182023	5/18/2023	Cattail	38.87429	-75.68269	Chlaenius tricolor	84	Yes	No
+CA05182023	5/18/2023	Cattail	38.87429	-75.68269	Chlaenius tricolor	85	Yes	No
+CA05242023	5/24/2023	Cattail	38.87429	-75.68269	Chlaenius tricolor	86	Yes	No
+CA05182023	5/18/2023	Cattail	38.87429	-75.68269	Chlaenius tricolor	87	Yes	No
+CA05242023	5/24/2023	Cattail	38.87429	-75.68269	Chlaenius tricolor	88	Yes	Yes
+CA05182023	5/18/2023	Cattail	38.87429	-75.68269	Chlaenius tricolor	89	No	No
+CA05242023	5/24/2023	Cattail	38.87429	-75.68269	Chlaenius tricolor	90	Yes	No
+GBD05182023	5/18/2023	Greensboro dukes road	38.96886	-75.84604	Chlaenius tricolor	91	Yes	Yes
+GBD05112023	5/11/2023	Greensboro dukes road	38.96886	-75.84604	Chlaenius tricolor	92	Yes	Yes
+GBD05112023	5/11/2023	Greensboro dukes road	38.96886	-75.84604	Chlaenius tricolor	93	Yes	No
+GBD05182023	5/18/2023	Greensboro dukes road	38.96886	-75.84604	Chlaenius tricolor	94	No	No
+GBD05182023	5/18/2023	Greensboro dukes road	38.96886	-75.84604	Chlaenius tricolor	95	Yes	Yes
+GBD05252023	5/25/2023	Greensboro dukes road	38.96886	-75.84604	Chlaenius tricolor	96	Yes	Yes
+GBD05112023	5/11/2023	Greensboro dukes road	38.96886	-75.84604	Chlaenius tricolor	97	Yes	Yes
+GBD05252023	5/25/2023	Greensboro dukes road	38.96886	-75.84604	Chlaenius tricolor	98	Yes	No
+GBD05252023	5/25/2023	Greensboro dukes road	38.96886	-75.84604	Chlaenius tricolor	99	Yes	No
+GBD05182023	5/18/2023	Greensboro dukes road	38.96886	-75.84604	Chlaenius tricolor	100	Yes	Yes
+MC05032022	5/3/2023	McCloskey	39.04619	-75.523391	Chlaenius tricolor	101	Yes	Yes
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Chlaenius tricolor	102	Yes	No
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Chlaenius tricolor	103	Yes	Yes
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Chlaenius tricolor	104	Yes	Yes
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Chlaenius tricolor	105	Yes	Yes
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Chlaenius tricolor	106	Yes	Yes
+MC05242023	5/24/2023	McCloskey	39.04619	-75.523391	Chlaenius tricolor	107	Yes	Yes
+MC05242023	5/24/2023	McCloskey	39.04619	-75.523391	Chlaenius tricolor	108	Yes	No
+MC05242023	5/24/2023	McCloskey	39.04619	-75.523391	Chlaenius tricolor	109	Yes	No
+MC05242023	5/24/2023	McCloskey	39.04619	-75.523391	Chlaenius tricolor	110	Yes	Yes
+EM06052023	6/5/2023	Emmerson	39.53283	-75.627583	Chlaenius tricolor	111	Yes	No
+EM06052023	6/5/2023	Emmerson	39.53283	-75.627583	Chlaenius tricolor	112	Yes	Yes
+EM06052023	6/5/2023	Emmerson	39.53283	-75.627583	Chlaenius tricolor	113	Yes	Yes
+EM06052023	6/5/2023	Emmerson	39.53283	-75.627583	Chlaenius tricolor	114	Yes	No
+EM06052023	6/5/2023	Emmerson	39.53283	-75.627583	Chlaenius tricolor	115	Yes	No
+EM06052023	6/5/2023	Emmerson	39.53283	-75.627583	Chlaenius tricolor	116	Yes	No
+EM06052023	6/5/2023	Emmerson	39.53283	-75.627583	Chlaenius tricolor	117	Yes	No
+EM06052023	6/5/2023	Emmerson	39.53283	-75.627583	Chlaenius tricolor	118	Yes	No
+EM06052023	6/5/2023	Emmerson	39.53283	-75.627583	Chlaenius tricolor	119	No	No
+EM06052023	6/5/2023	Emmerson	39.53283	-75.627583	Chlaenius tricolor	120	Yes	No
+PI05252022	5/25/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	121	Yes	No
+PI05252022	5/25/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	122	Yes	No
+PI05252022	5/25/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	123	No	No
+PI05172022	5/17/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	124	Yes	No
+PI05172022	5/17/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	125	Yes	No
+PI05172022	5/17/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	126	Yes	No
+PI05202022	5/20/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	127	Yes	No
+PI05202022	5/20/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	128	Yes	Yes
+PI05112022	5/11/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	129	Yes	No
+PI05112022	5/11/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	130	Yes	No
+PI06012022	6/1/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	131	Yes	No
+PI06012022	6/1/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	132	Yes	Yes
+PI06032022	6/3/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	133	Yes	Yes
+PI06032022	6/3/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	134	Yes	Yes
+PI06032022	6/3/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	135	Yes	Yes
+PI06012022	6/1/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	136	Yes	No
+PI06012022	6/1/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	137	Yes	Yes
+PI06012022	6/1/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	138	Yes	Yes
+PI06032022	6/3/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	139	Yes	Yes
+PI06032022	6/3/2022	Pierson	39.24773	-75.662297	Chlaenius tricolor	140	Yes	Yes
+TE04202023	4/20/2023	Templeville	39.1206	-75.80536	Chlaenius tricolor	141	Yes	No
+TE04202023	4/20/2023	Templeville	39.1206	-75.80536	Chlaenius tricolor	142	No	Yes
+TE04272023	4/27/2023	Templeville	39.1206	-75.80536	Chlaenius tricolor	143	Yes	No
+TE04132023	4/13/2023	Templeville	39.1206	-75.80536	Chlaenius tricolor	144	Yes	No
+TE04132023	4/13/2023	Templeville	39.1206	-75.80536	Chlaenius tricolor	145	Yes	No
+TE04132023	4/13/2023	Templeville	39.1206	-75.80536	Chlaenius tricolor	146	Yes	No
+TE04272023	4/27/2023	Templeville	39.1206	-75.80536	Chlaenius tricolor	147	Yes	No
+TE04202023	4/20/2023	Templeville	39.1206	-75.80536	Chlaenius tricolor	148	Yes	No
+TE04272023	4/27/2023	Templeville	39.1206	-75.80536	Chlaenius tricolor	149	Yes	Yes
+TE04272023	4/27/2023	Templeville	39.1206	-75.80536	Chlaenius tricolor	150	Yes	No
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Agonum punctiforme	151	Yes	Yes
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Agonum punctiforme	152	Yes	Yes
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Agonum punctiforme	153	Yes	Yes
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Agonum punctiforme	154	Yes	Yes
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Agonum punctiforme	155	Yes	Yes
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Agonum punctiforme	156	Yes	Yes
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Agonum punctiforme	157	Yes	Yes
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Agonum punctiforme	158	Yes	Yes
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Agonum punctiforme	159	Yes	Yes
+F03312022	3/31/2022	Frightland	39.52667	-75.644	Agonum punctiforme	160	Yes	Yes
+KE04132023	4/13/2023	Kenton	39.24448	-75.66135	Agonum punctiforme	161	Yes	Yes
+KE04132023	4/13/2023	Kenton	39.24448	-75.66135	Agonum punctiforme	162	Yes	Yes
+KE04132023	4/13/2023	Kenton	39.24448	-75.66135	Agonum punctiforme	163	Yes	Yes
+KE04072023	4/7/2023	Kenton	39.24448	-75.66135	Agonum punctiforme	164	Yes	Yes
+KE04132023	4/13/2023	Kenton	39.24448	-75.66135	Agonum punctiforme	165	Yes	Yes
+KE04132023	4/13/2023	Kenton	39.24448	-75.66135	Agonum punctiforme	166	Yes	Yes
+KE04072023	4/7/2023	Kenton	39.24448	-75.66135	Agonum punctiforme	167	Yes	No
+KE04072023	4/7/2023	Kenton	39.24448	-75.66135	Agonum punctiforme	168	Yes	No
+KE04072023	4/7/2023	Kenton	39.24448	-75.66135	Agonum punctiforme	169	Yes	No
+KE04072023	4/7/2023	Kenton	39.24448	-75.66135	Agonum punctiforme	170	Yes	No
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Agonum punctiforme	171	Yes	No
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Agonum punctiforme	172	Yes	No
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Agonum punctiforme	173	Yes	Yes
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Agonum punctiforme	174	yes	Yes
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Agonum punctiforme	175	Yes	No
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Agonum punctiforme	176	Yes	Yes
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Agonum punctiforme	177	Yes	Yes
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Agonum punctiforme	178	Yes	Yes
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Agonum punctiforme	179	Yes	Yes
+MC04082022	4/8/2022	McCloskey	39.04619	-75.523391	Agonum punctiforme	180	Yes	No
+HBb05042023	5/4/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	181	Yes	No
+HBb05042023	5/4/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	182	Yes	No
+HBb05042023	5/4/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	183	Yes	No
+HBb05112023	5/11/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	184	Yes	Yes
+HBb05112023	5/11/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	185	Yes	Yes
+HBb05132023	5/13/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	186	Yes	Yes
+HBb05182023	5/18/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	187	Yes	No
+HBb05182023	5/18/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	188	Yes	No
+HBb05252023	5/25/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	189	Yes	No
+HBb05252023	5/25/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	190	Yes	No
+HBb06012023	6/1/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	191	Yes	Yes
+HBb06012023	6/1/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	192	Yes	No
+HBb06012023	6/1/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	193	Yes	Yes
+HBb06082023	6/8/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	194	Yes	Yes
+HBb06082023	6/8/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	195	Yes	Yes
+HBb06162023	6/16/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	196	Yes	Yes
+HBb06162023	6/16/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	197	Yes	No
+HBb06162023	6/16/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	198	Yes	Yes
+HBb06082023	6/8/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	199	Yes	Yes
+HBb06082023	6/8/2023	Hillsboro wheat	38.91627	-75.9325363	Agonum punctiforme	200	Yes	Yes
+IS03302023	3/30/2023	Isaacson	39.39619	-75.765389	Agonum punctiforme	201	Yes	Yes
+IS03302023	3/30/2023	Isaacson	39.39619	-75.765389	Agonum punctiforme	202	Yes	No
+IS03302023	3/30/2023	Isaacson	39.39619	-75.765389	Agonum punctiforme	203	Yes	No
+IS03302023	3/30/2023	Isaacson	39.39619	-75.765389	Agonum punctiforme	204	Yes	No
+IS03232023	3/23/2023	Isaacson	39.39619	-75.765389	Agonum punctiforme	205	No	No
+IS03232023	3/23/2023	Isaacson	39.39619	-75.765389	Agonum punctiforme	206	Yes	Yes
+IS03232023	3/23/2023	Isaacson	39.39619	-75.765389	Agonum punctiforme	207	Yes	Yes
+IS03232023	3/23/2023	Isaacson	39.39619	-75.765389	Agonum punctiforme	208	Yes	No
+IS03232023	3/23/2023	Isaacson	39.39619	-75.765389	Agonum punctiforme	209	Yes	No
+IS03232023	3/23/2023	Isaacson	39.39619	-75.765389	Agonum punctiforme	210	Yes	No
+IS04082022	4/8/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	211	Yes	No
+IS04082022	4/8/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	212	yes	No
+IS04082022	4/8/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	213	Yes	No
+IS04082022	4/8/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	214	Yes	No
+IS04082022	4/8/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	215	Yes	No
+IS04142022	4/14/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	216	Yes	Yes
+IS04142022	4/14/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	217	Yes	No
+IS04142022	4/14/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	218	Yes	Yes
+IS04142022	4/14/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	219	Yes	Yes
+IS04142022	4/14/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	220	Yes	No
+IS05192022	5/19/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	221	Yes	Yes
+IS05192022	5/19/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	222	Yes	No
+IS05122022	5/12/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	223	Yes	No
+IS05122022	5/12/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	224	yes	No
+IS05122022	5/12/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	225	Yes	No
+IS05042022	5/4/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	226	Yes	No
+IS05042022	5/4/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	227	Yes	No
+IS05122022	5/12/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	228	Yes	No
+IS05042022	5/4/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	229	Yes	Yes
+IS05192022	5/19/2022	Isaacson	39.39619	-75.765389	Agonum punctiforme	230	Yes	Yes
+HB03242023	3/24/2023	Hillsboro Stubble	38.91559	-75.93353	Agonum punctiforme	231	Yes	No
+HB03242023	3/24/2023	Hillsboro Stubble	38.91559	-75.93353	Agonum punctiforme	232	Yes	No
+HB03242023	3/24/2023	Hillsboro Stubble	38.91559	-75.93353	Agonum punctiforme	233	Yes	No
+HB03242023	3/24/2023	Hillsboro Stubble	38.91559	-75.93353	Agonum punctiforme	234	Yes	No
+HB03242023	3/24/2023	Hillsboro Stubble	38.91559	-75.93353	Agonum punctiforme	235	Yes	No
+HB03242023	3/24/2023	Hillsboro Stubble	38.91559	-75.93353	Agonum punctiforme	236	Yes	No
+HB03242023	3/24/2023	Hillsboro Stubble	38.91559	-75.93353	Agonum punctiforme	237	Yes	No
+HB03242023	3/24/2023	Hillsboro Stubble	38.91559	-75.93353	Agonum punctiforme	238	Yes	No
+HB03242023	3/24/2023	Hillsboro Stubble	38.91559	-75.93353	Agonum punctiforme	239	Yes	No
+HB03242023	3/24/2023	Hillsboro Stubble	38.91559	-75.93353	Agonum punctiforme	240	Yes	No
+GB04202023	4/20/2023	Greensboro	38.94958	-75.7407	Agonum punctiforme	241	Yes	No
+GB04202023	4/20/2023	Greensboro	38.94958	-75.7407	Agonum punctiforme	242	Yes	No
+GB04202023	4/20/2023	Greensboro	38.94958	-75.7407	Agonum punctiforme	243	Yes	No
+GB04272023	4/27/2023	Greensboro	38.94958	-75.7407	Agonum punctiforme	244	Yes	No
+GB04272023	4/27/2023	Greensboro	38.94958	-75.7407	Agonum punctiforme	245	Yes	No
+GB04132023	4/13/2023	Greensboro	38.94958	-75.7407	Agonum punctiforme	246	Yes	No
+GB04272023	4/27/2023	Greensboro	38.94958	-75.7407	Agonum punctiforme	247	Yes	No
+GB04132023	4/13/2023	Greensboro	38.94958	-75.7407	Agonum punctiforme	248	Yes	No
+GB04272023	4/27/2023	Greensboro	38.94958	-75.7407	Agonum punctiforme	249	Yes	No
+GB04132023	4/13/2023	Greensboro	38.94958	-75.7407	Agonum punctiforme	250	Yes	No
+EM03282023	3/28/2023	Emmerson	39.53283	-75.62758	Agonum punctiforme	251	yes	No
+EM03282023	3/28/2023	Emmerson	39.53283	-75.62758	Agonum punctiforme	252	Yes	No
+EM03282023	3/28/2023	Emmerson	39.53283	-75.62758	Agonum punctiforme	253	Yes	No
+EM03282023	3/28/2023	Emmerson	39.53283	-75.62758	Agonum punctiforme	254	Yes	Yes
+EM03282023	3/28/2023	Emmerson	39.53283	-75.62758	Agonum punctiforme	255	Yes	No
+EM03282023	3/28/2023	Emmerson	39.53283	-75.62758	Agonum punctiforme	256	Yes	No
+EM03282023	3/28/2023	Emmerson	39.53283	-75.62758	Agonum punctiforme	257	Yes	No
+EM03282023	3/28/2023	Emmerson	39.53283	-75.62758	Agonum punctiforme	258	Yes	No
+EM03282023	3/28/2023	Emmerson	39.53283	-75.62758	Agonum punctiforme	259	Yes	No
+EM03282023	3/28/2023	Emmerson	39.53283	-75.62758	Agonum punctiforme	260	Yes	No
+PH05172023	5/17/2023	Phillips	38.70591	-75.313241	Pterostichus melanarius	261	Yes	Yes
+PH05172023	5/17/2023	Phillips	38.70591	-75.313241	Pterostichus melanarius	262	Yes	Yes
+PH05252023	5/25/2023	Phillips	38.70591	-75.313241	Pterostichus melanarius	263	Yes	Yes
+PH05252023	5/25/2023	Phillips	38.70591	-75.313241	Pterostichus melanarius	264	Yes	Yes
+PH05252023	5/25/2023	Phillips	38.70591	-75.313241	Pterostichus melanarius	265	Yes	Yes
+PH05252023	5/25/2023	Phillips	38.70591	-75.313241	Pterostichus melanarius	266	Yes	Yes
+PH05172023	5/17/2023	Phillips	38.70591	-75.313241	Pterostichus melanarius	267	Yes	Yes
+PH05302023	5/30/2023	Phillips	38.70591	-75.313241	Pterostichus melanarius	268	Yes	Yes
+PH05302023	5/30/2023	Phillips	38.70591	-75.313241	Pterostichus melanarius	269	No	Yes
+PH05302023	5/30/2023	Phillips	38.70591	-75.313241	Pterostichus melanarius	270	Yes	Yes
+IS06072023	6/7/2023	Isaacson	39.39619	-75.765389	Pterostichus melanarius	271	No	Yes
+IS06072023	6/7/2023	Isaacson	39.39619	-75.765389	Pterostichus melanarius	272	No	Yes
+IS06072023	6/7/2023	Isaacson	39.39619	-75.765389	Pterostichus melanarius	273	Yes	Yes
+IS06072023	6/7/2023	Isaacson	39.39619	-75.765389	Pterostichus melanarius	274	No	Yes
+IS06072023	6/7/2023	Isaacson	39.39619	-75.765389	Pterostichus melanarius	275	Yes	Yes
+IS06072023	6/7/2023	Isaacson	39.39619	-75.765389	Pterostichus melanarius	276	No	Yes
+IS06072023	6/7/2023	Isaacson	39.39619	-75.765389	Pterostichus melanarius	277	Yes	Yes
+IS06072023	6/7/2023	Isaacson	39.39619	-75.765389	Pterostichus melanarius	278	Yes	No
+IS06072023	6/7/2023	Isaacson	39.39619	-75.765389	Pterostichus melanarius	279	No	Yes
+IS06072023	6/7/2023	Isaacson	39.39619	-75.765389	Pterostichus melanarius	280	Yes	Yes
+KW05252023	5/25/2023	Key wallace	38.445611	-76.081111	Scarites quadriceps	281	Yes	Yes
+KW05252023	5/25/2023	Key wallace	38.445611	-76.081111	Scarites quadriceps	282	Yes	Yes
+KW05252023	5/25/2023	Key wallace	38.445611	-76.081111	Scarites quadriceps	283	Yes	Yes
+KW05252023	5/25/2023	Key wallace	38.445611	-76.081111	Scarites quadriceps	284	Yes	Yes
+KW05252023	5/25/2023	Key wallace	38.445611	-76.081111	Scarites quadriceps	285	Yes	Yes
+KW05252023	5/25/2023	Key wallace	38.445611	-76.081111	Scarites quadriceps	286	Yes	No
+KW05252023	5/25/2023	Key wallace	38.445611	-76.081111	Scarites quadriceps	287	No	Yes
+KW05252023	5/25/2023	Key wallace	38.445611	-76.081111	Scarites quadriceps	288	Yes	Yes
+KW05252023	5/25/2023	Key wallace	38.445611	-76.081111	Scarites quadriceps	289	Yes	Yes
+KW05252023	5/25/2023	Key wallace	38.445611	-76.081111	Scarites quadriceps	290	Yes	Yes
+GB04272023	4/27/2023	Greensboro	38.94958	-75.7407	Amphasia sericea	291	No	Yes
+GB04272023	4/27/2023	Greensboro	38.94958	-75.7407	Amphasia sericea	292	Yes	Yes
+GB04272023	4/27/2023	Greensboro	38.94958	-75.7407	Amphasia sericea	293	Yes	Yes
+GB04202023	4/20/2023	Greensboro	38.94958	-75.7407	Amphasia sericea	294	Yes	Yes
+GB04202023	4/20/2023	Greensboro	38.94958	-75.7407	Amphasia sericea	295	No	Yes
+GB04272023	4/27/2023	Greensboro	38.94958	-75.7407	Amphasia sericea	296	Yes	Yes
+GB04132023	4/13/2023	Greensboro	38.94958	-75.7407	Amphasia sericea	297	Yes	Yes
+GB04132023	4/13/2023	Greensboro	38.94958	-75.7407	Amphasia sericea	298	Yes	Yes
+GB04202023	4/20/2023	Greensboro	38.94958	-75.7407	Amphasia sericea	299	No	Yes
+GB04202023	4/20/2023	Greensboro	38.94958	-75.7407	Amphasia sericea	300	No	Yes
+MC04212023	4/21/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	301	yes	Yes
+MC04212023	4/21/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	302	Yes	Yes
+MC04272023	4/27/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	303	Yes	Yes
+MC04272023	4/27/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	304	Yes	No
+MC04272023	4/27/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	305	Yes	No
+MC04132023	4/13/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	306	No	Yes
+MC04132023	4/13/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	307	Yes	Yes
+MC04212023	4/21/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	308	Yes	Yes
+MC04272023	4/27/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	309	Yes	Yes
+MC04132023	4/13/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	310	Yes	No
+MC04212023	4/21/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	311	Yes	No
+MC04212023	4/21/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	312	Yes	No
+MC04272023	4/27/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	313	Yes	No
+MC04272023	4/27/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	314	No	Yes
+MC04272023	4/27/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	315	No	Yes
+MC04132023	4/13/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	316	Yes	Yes
+MC04132023	4/13/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	317	Yes	Yes
+MC04132023	4/13/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	318	Yes	No
+MC04072023	4/7/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	319	No	Yes
+MC04072023	4/7/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	320	No	Yes
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	321	Yes	Yes
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	322	Yes	No
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	323	Yes	No
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	324	Yes	No
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	325	Yes	No
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	326	Yes	Yes
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	327	Yes	No
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	328	Yes	Yes
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	329	Yes	Yes
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus chalcites 	330	No	Yes
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	331	No	Yes
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	332	Yes	No
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	333	No	No
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	334	No	Yes
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	335	No	No
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	336	Yes	Yes
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	337	Yes	No
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	338	Yes	No
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	339	Yes	No
+MC05182023	5/18/2023	McCloskey	39.04619	-75.523391	Poecilus lucublandus	340	No	No
+IS04082022	4/8/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	341	No	Yes
+IS04082022	4/8/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	342	No	Yes
+IS04142022	4/14/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	343	No	Yes
+IS04142022	4/14/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	344	No	No
+IS04142022	4/14/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	345	No	Yes
+IS04142022	4/14/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	346	No	Yes
+IS04142022	4/14/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	347	No	Yes
+IS04082022	4/8/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	348	Yes	Yes
+IS04082022	4/8/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	349	yes	Yes
+IS04082022	4/8/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	350	yes	Yes
+IS04142022	4/14/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	351	yes	Yes
+IS04142022	4/14/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	352	Yes	Yes
+IS04142022	4/14/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	353	No	Yes
+IS04142022	4/14/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	354	Yes	Yes
+IS04142022	4/14/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	355	Yes	Yes
+IS04082022	4/8/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	356	Yes	Yes
+IS04082022	4/8/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	357	Yes	Yes
+IS04082022	4/8/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	358	Yes	Yes
+IS04082022	4/8/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	359	No	Yes
+IS04082022	4/8/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	360	Yes	Yes
+IS05042022	5/4/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	361	Yes	Yes
+IS05042022	5/4/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	362	Yes	Yes
+IS05042022	5/4/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	363	Yes	No
+IS05192022	5/19/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	364	Yes	No
+IS05192022	5/19/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	365	Yes	Yes
+IS05192022	5/19/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	366	Yes	No
+IS05122022	5/12/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	367	Yes	Yes
+IS05122022	5/12/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	368	Yes	Yes
+IS05122022	5/12/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	369	Yes	Yes
+IS05122022	5/12/2022	Isaacson	39.39619	-75.765389	Poecilus lucublandus	370	Yes	Yes
+IS05042022	5/4/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	371	Yes	Yes
+IS05042022	5/4/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	372	Yes	Yes
+IS05042022	5/4/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	373	Yes	No
+IS05042022	5/4/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	374	Yes	Yes
+IS05192022	5/19/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	375	Yes	Yes
+IS05192022	5/19/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	376	Yes	No
+IS05192022	5/19/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	377	Yes	Yes
+IS05122022	5/12/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	378	Yes	Yes
+IS05122022	5/12/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	379	Yes	Yes
+IS05122022	5/12/2022	Isaacson	39.39619	-75.765389	Poecilus chalcites 	380	Yes	Yes
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Harpalus affinis 	381	Yes	No
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Harpalus affinis 	382	Yes	No
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Harpalus affinis 	383	Yes	No
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Harpalus affinis 	384	Yes	Yes
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Harpalus affinis 	385	Yes	No
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Harpalus affinis 	386	Yes	No
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Harpalus affinis 	387	Yes	No
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Harpalus affinis 	388	Yes	No
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Harpalus affinis 	389	Yes	No
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Harpalus affinis 	390	Yes	No
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Poecilus lucublandus	391	Yes	No
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Poecilus lucublandus	392	Yes	No
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Poecilus lucublandus	393	Yes	No
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Poecilus lucublandus	394	Yes	No
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Poecilus lucublandus	395	Yes	No
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Poecilus lucublandus	396	Yes	No
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Poecilus lucublandus	397	Yes	Yes
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Poecilus lucublandus	398	Yes	No
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Poecilus lucublandus	399	Yes	Yes
+ME05252022	5/25/2022	Melvin	39.11786	-75.62891	Poecilus lucublandus	400	Yes	No
+GB04272023	4/27/2023	Greensboro	38.94958	-75.7407	Harpalus affinis 	401	No	Yes
+GB04132023	4/13/2023	Greensboro	38.94958	-75.7407	Harpalus affinis 	402	No	Yes
+GB04132023	4/13/2023	Greensboro	38.94958	-75.7407	Harpalus affinis 	403	Yes	Yes
+GB04062023	4/6/2023	Greensboro	38.94958	-75.7407	Harpalus affinis 	404	Yes	Yes
+GB04062023	4/6/2023	Greensboro	38.94958	-75.7407	Harpalus affinis 	405	Yes	Yes
+GB04132023	4/13/2023	Greensboro	38.94958	-75.7407	Harpalus affinis 	406	Yes	Yes
+GB04132023	4/13/2023	Greensboro	38.94958	-75.7407	Harpalus affinis 	407	Yes	Yes
+GB04272023	4/27/2023	Greensboro	38.94958	-75.7407	Harpalus affinis 	408	Yes	Yes
+GB04202023	4/20/2023	Greensboro	38.94958	-75.7407	Harpalus affinis 	409	Yes	Yes
+GB04272023	4/27/2023	Greensboro	38.94958	-75.7407	Harpalus affinis 	410	Yes	Yes
+GB04132023	4/13/2023	Greensboro	38.94958	-75.7407	Harpalus rufipes	411	Yes	Yes
+GB04132023	4/13/2023	Greensboro	38.94958	-75.7407	Harpalus rufipes	412	Yes	Yes
+GB04132023	4/13/2023	Greensboro	38.94958	-75.7407	Harpalus rufipes	413	Yes	Yes
+GB04202023	4/20/2023	Greensboro	38.94958	-75.7407	Harpalus rufipes	414	Yes	Yes
+GB04202023	4/20/2023	Greensboro	38.94958	-75.7407	Harpalus rufipes	415	Yes	Yes
+GB04202023	4/27/2023	Greensboro	38.94958	-75.7407	Harpalus rufipes	416	Yes	Yes
+GB04272023	4/27/2023	Greensboro	38.94958	-75.7407	Harpalus rufipes	417	Yes	Yes
+GB04272023	4/27/2023	Greensboro	38.94958	-75.7407	Harpalus rufipes	418	Yes	Yes
+GB04272023	4/27/2023	Greensboro	38.94958	-75.7407	Harpalus rufipes	419	Yes	Yes
+GB04272023	4/27/2023	Greensboro	38.94958	-75.7407	Harpalus rufipes	420	Yes	Yes
+CA05182023	5/18/2023	Cattail	38.87429	-75.68269	Poecilus chalcites 	421	Yes	Yes
+CA05182023	5/18/2023	Cattail	38.87429	-75.68269	Poecilus chalcites 	422	Yes	Yes
+CA05242023	5/24/2023	Cattail	38.87429	-75.68269	Poecilus chalcites 	423	Yes	Yes
+CA05242023	5/24/2023	Cattail	38.87429	-75.68269	Poecilus chalcites 	424	Yes	Yes
+CA05242023	5/24/2023	Cattail	38.87429	-75.68269	Poecilus chalcites 	425	Yes	Yes
+CA05242023	5/24/2023	Cattail	38.87429	-75.68269	Poecilus chalcites 	426	Yes	Yes
+CA05182023	5/18/2023	Cattail	38.87429	-75.68269	Poecilus chalcites 	427	Yes	Yes
+CA05182023	5/18/2023	Cattail	38.87429	-75.68269	Poecilus chalcites 	428	Yes	Yes
+CA05182023	5/18/2023	Cattail	38.87429	-75.68269	Poecilus chalcites 	429	Yes	Yes
+CA05242023	5/24/2023	Cattail	38.87429	-75.68269	Poecilus chalcites 	430	Yes	Yes
+EM06092022	6/9/2022	Emmerson	39.53283	-75.627583	Poecilus chalcites 	431	Yes	Yes
+EM06092022	6/9/2022	Emmerson	39.53283	-75.627583	Poecilus chalcites 	432	Yes	Yes
+EM06022022	6/2/2022	Emmerson	39.53283	-75.627583	Poecilus chalcites 	433	Yes	Yes
+EM06022022	6/2/2022	Emmerson	39.53283	-75.627583	Poecilus chalcites 	434	Yes	Yes
+EM06022022	6/2/2022	Emmerson	39.53283	-75.627583	Poecilus chalcites 	435	Yes	Yes
+EM06092022	6/9/2022	Emmerson	39.53283	-75.627583	Poecilus chalcites 	436	Yes	Yes
+EM06092022	6/9/2022	Emmerson	39.53283	-75.627583	Poecilus chalcites 	437	Yes	Yes
+EM06092022	6/9/2022	Emmerson	39.53283	-75.627583	Poecilus chalcites 	438	Yes	Yes
+EM06022022	6/2/2022	Emmerson	39.53283	-75.627583	Poecilus chalcites 	439	Yes	Yes
+EM06022022	6/2/2022	Emmerson	39.53283	-75.627583	Poecilus chalcites 	440	Yes	Yes
+F05262022	5/26/2022	Frightland	39.52667	-75.644	Poecilus chalcites 	441	Yes	Yes
+F05262022	5/26/2022	Frightland	39.52667	-75.644	Poecilus chalcites 	442	Yes	Yes
+F05262022	5/26/2022	Frightland	39.52667	-75.644	Poecilus chalcites 	443	Yes	Yes
+F05262022	5/26/2022	Frightland	39.52667	-75.644	Poecilus chalcites 	444	Yes	Yes
+F05262022	5/26/2022	Frightland	39.52667	-75.644	Poecilus chalcites 	445	Yes	Yes
+F05262022	5/26/2022	Frightland	39.52667	-75.644	Poecilus chalcites 	446	Yes	Yes
+F05262022	5/26/2022	Frightland	39.52667	-75.644	Poecilus chalcites 	447	Yes	Yes
+F05262022	5/26/2022	Frightland	39.52667	-75.644	Poecilus chalcites 	448	Yes	Yes
+F05262022	5/26/2022	Frightland	39.52667	-75.644	Poecilus chalcites 	449	Yes	Yes
+F05262022	5/26/2022	Frightland	39.52667	-75.644	Poecilus chalcites 	450	Yes	Yes
+MC05032022	5/3/2022	McCloskey	39.04619	-75.523391	Poecilus chalcites 	451	Yes	Yes
+MC05032022	5/3/2022	McCloskey	39.04619	-75.523391	Poecilus chalcites 	452	Yes	Yes
+MC05032022	5/3/2022	McCloskey	39.04619	-75.523391	Poecilus chalcites 	453	Yes	Yes
+MC05032022	5/3/2022	McCloskey	39.04619	-75.523391	Poecilus chalcites 	454	Yes	Yes
+MC05032022	5/3/2022	McCloskey	39.04619	-75.523391	Poecilus chalcites 	455	Yes	Yes
+MC05032022	5/3/2022	McCloskey	39.04619	-75.523391	Poecilus chalcites 	456	Yes	Yes
+MC05172022	5/17/2022	McCloskey	39.04619	-75.523391	Poecilus chalcites 	457	Yes	Yes
+MC05172022	5/17/2022	McCloskey	39.04619	-75.523391	Poecilus chalcites 	458	Yes	Yes
+MC05172022	5/17/2022	McCloskey	39.04619	-75.523391	Poecilus chalcites 	459	Yes	Yes
+MC05172022	5/17/2022	McCloskey	39.04619	-75.523391	Poecilus chalcites 	460	Yes	Yes
+TE04202023	4/20/2023	Templeville	39.1206	-75.80536	Poecilus chalcites 	461	Yes	Yes
+TE04202023	4/20/2023	Templeville	39.1206	-75.80536	Poecilus chalcites 	462	Yes	Yes
+TE04202023	4/20/2023	Templeville	39.1206	-75.80536	Poecilus chalcites 	463	Yes	Yes
+TE04202023	4/20/2023	Templeville	39.1206	-75.80536	Poecilus chalcites 	464	Yes	Yes
+TE04272023	4/27/2023	Templeville	39.1206	-75.80536	Poecilus chalcites 	465	Yes	Yes
+TE04272023	4/27/2023	Templeville	39.1206	-75.80536	Poecilus chalcites 	466	Yes	Yes
+TE04272023	4/27/2023	Templeville	39.1206	-75.80536	Poecilus chalcites 	467	Yes	Yes
+TE04272023	4/27/2023	Templeville	39.1206	-75.80536	Poecilus chalcites 	468	Yes	Yes
+TE04132023	4/13/2023	Templeville	39.1206	-75.80536	Poecilus chalcites 	469	Yes	Yes
+TE04132023	4/13/2023	Templeville	39.1206	-75.80536	Poecilus chalcites 	470	Yes	Yes
+IS04272023	4/27/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	471	Yes	Yes
+IS04272023	4/27/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	472	Yes	Yes
+IS04272023	4/27/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	473	Yes	Yes
+IS04272023	4/27/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	474	Yes	Yes
+IS04272023	4/27/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	475	Yes	Yes
+IS04272023	4/27/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	476	Yes	Yes
+IS04272023	4/27/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	477	Yes	Yes
+IS04272023	4/27/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	478	Yes	Yes
+IS04272023	4/27/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	479	Yes	Yes
+IS04272023	4/27/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	480	Yes	Yes
+IS05312023	5/31/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	481	Yes	Yes
+IS05312023	5/31/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	482	Yes	Yes
+IS05312023	5/31/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	483	Yes	Yes
+IS05312023	5/31/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	484	Yes	Yes
+IS05102023	5/10/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	485	Yes	Yes
+IS05102023	5/10/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	486	Yes	Yes
+IS05102023	5/10/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	487	Yes	Yes
+IS05102023	5/10/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	488	Yes	Yes
+IS05102023	5/10/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	489	Yes	Yes
+IS05102023	5/10/2023	Isaacson	39.39619	-75.765389	Poecilus chalcites 	490	Yes	Yes
+PH04182022	4/18/2022	Phillips	38.70591	-75.313241	Poecilus chalcites 	491	Yes	Yes
+PH04182022	4/18/2022	Phillips	38.70591	-75.313241	Poecilus chalcites 	492	Yes	Yes
+PH04182022	4/18/2022	Phillips	38.70591	-75.313241	Poecilus chalcites 	493	Yes	Yes
+PH04182022	4/18/2022	Phillips	38.70591	-75.313241	Poecilus chalcites 	494	Yes	Yes
+PH04182022	4/18/2022	Phillips	38.70591	-75.313241	Poecilus chalcites 	495	Yes	Yes
+PH04182022	4/18/2022	Phillips	38.70591	-75.313241	Poecilus chalcites 	496	Yes	Yes
+PH04182022	4/18/2022	Phillips	38.70591	-75.313241	Poecilus chalcites 	497	Yes	Yes
+PH04182022	4/18/2022	Phillips	38.70591	-75.313241	Poecilus chalcites 	498	Yes	Yes
+PH04182022	4/18/2022	Phillips	38.70591	-75.313241	Poecilus chalcites 	499	Yes	Yes
+PH04182022	4/18/2022	Phillips	38.70591	-75.313241	Poecilus chalcites 	500	Yes	Yes
+PI05172022	5/17/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	501	Yes	Yes
+PI05132022	5/13/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	502	Yes	Yes
+PI05132022	5/13/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	503	Yes	Yes
+PI05202022	5/20/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	504	Yes	Yes
+PI05112022	5/11/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	505	Yes	Yes
+PI05112022	5/11/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	506	Yes	Yes
+PI05202022	5/20/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	507	Yes	Yes
+PI05202022	5/20/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	508	Yes	Yes
+PI05252022	5/25/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	509	Yes	Yes
+PI05252022	5/25/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	510	Yes	Yes
+PI06032022	6/3/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	511	Yes	Yes
+PI06032022	6/3/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	512	Yes	Yes
+PI06032022	6/3/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	513	Yes	Yes
+PI06032022	6/3/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	514	Yes	Yes
+PI06012022	6/1/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	515	Yes	Yes
+PI06012022	6/1/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	516	Yes	Yes
+PI06012022	6/1/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	517	Yes	Yes
+PI06012022	6/1/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	518	Yes	Yes
+PI06152022	6/15/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	519	Yes	Yes
+PI06122022	6/12/2022	Pierson	39.24773	-75.662297	Poecilus chalcites 	520	Yes	No
+GBD06012023	6/1/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	521	Yes	Yes
+GBD06012023	6/1/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	522	Yes	Yes
+GBD06082023	6/8/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	523	Yes	Yes
+GBD06082023	6/8/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	524	Yes	Yes
+GBD06082023	6/8/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	525	Yes	Yes
+GBD06082023	6/8/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	526	Yes	Yes
+GBD06162023	6/16/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	527	Yes	Yes
+GBD06162023	6/16/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	528	Yes	Yes
+GBD06162023	6/16/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	529	Yes	Yes
+GBD06292023	6/29/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	530	Yes	Yes
+GBD05112023	5/11/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	531	Yes	Yes
+GBD05112023	5/11/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	532	Yes	No
+GBD05182023	5/18/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	533	Yes	No
+GBD05182023	5/18/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	534	Yes	No
+GBD05182023	5/18/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	535	Yes	No
+GBD05132023	5/13/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	536	Yes	No
+GBD05132023	5/13/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	537	Yes	No
+GBD05252023	5/25/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	538	Yes	No
+GBD05252023	5/25/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	539	Yes	No
+GBD05252023	5/25/2023	Greensboro dukes road	38.96886	-75.84604	Poecilus chalcites 	540	Yes	No
